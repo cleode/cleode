@@ -96,7 +96,13 @@
     .split p:first-child { margin-top: 0; }
     .topics { gap: .45rem; }
     .topics li { padding: .25rem .7rem; border: 1px solid var(--line); border-radius: 2rem; font-size: .88rem; }
-    .papers { margin-top: 1.4rem; }
+    .publication-group + .publication-group { margin-top: 2rem; }
+    .publication-group h3 {
+      margin: 0 0 .65rem;
+      font-family: var(--serif);
+      font-size: 1.55rem;
+      font-weight: 400;
+    }
     .papers li { padding-block: 1rem; border-top: 1px solid var(--line); }
     .paper-title { margin: 0; font-weight: 650; line-height: 1.4; }
     .meta { margin: .25rem 0 0; color: var(--muted); font-size: .93rem; }
@@ -133,7 +139,7 @@
       <div class="hero-copy">
         <p class="affiliation" data-en="Roma Tre University">Università degli Studi Roma Tre</p>
         <h1>Claudia Leoni</h1>
-        <p class="intro" data-en="I am a telecommunications engineer and a PhD student in Applied Electronics. I study how to integrate optical and radio-frequency links into next-generation wireless networks.">Ingegnere delle telecomunicazioni e dottoranda in Elettronica applicata. Studio come integrare collegamenti ottici e a radiofrequenza nelle reti wireless di nuova generazione.</p>
+        <p class="intro" data-en="I am a telecommunications engineer and a PhD student in Applied Electronics. I study how to integrate optical and radio-frequency links into next-generation wireless networks.">Ingegnere delle Telecomunicazioni e dottoranda in Elettronica Applicata. Studio come integrare collegamenti ottici e a radiofrequenza nelle reti wireless di nuova generazione.</p>
         <ul class="links">
           <li><a href="https://www.linkedin.com/in/claudia-leoni-33255226b/">LinkedIn</a></li>
           <li><a href="https://scholar.google.com/citations?user=uhHrR7kAAAAJ&amp;hl=en">Google Scholar</a></li>
@@ -146,7 +152,7 @@
     <section class="split" id="ricerca">
       <h2 data-en="Research">Ricerca</h2>
       <div>
-        <p data-en="My research focuses on optical and radio-frequency (RF) wireless communications, particularly reconfigurable intelligent surfaces (RIS). I study hybrid RF and visible light communication (VLC) networks, MAC protocols, and integrated sensing and communications (ISAC).">Mi occupo di comunicazioni wireless ottiche e a radiofrequenza (RF), con particolare attenzione alle superfici intelligenti riconfigurabili (RIS). Nei miei lavori studio reti ibride RF e a luce visibile (VLC), protocolli a livello MAC e l’integrazione tra comunicazione e rilevamento (ISAC).</p>
+        <p data-en="My research focuses on optical and radio-frequency (RF) wireless communications, particularly reconfigurable intelligent surfaces (RIS). I study hybrid RF and visible light communication (VLC) networks, MAC protocols, and integrated sensing and communications (ISAC).">Mi occupo di comunicazioni wireless ottiche e a radiofrequenza (RF), con particolare attenzione alle superfici intelligenti riconfigurabili (RIS). Nei miei lavori, studio reti ibride RF e a luce visibile (VLC), protocolli a livello MAC e l’integrazione tra comunicazione e rilevamento (ISAC).</p>
         <ul class="topics" aria-label="Temi di ricerca" data-en-aria-label="Research topics">
           <li data-en="6G wireless networks">Reti wireless 6G</li>
           <li data-en="Visible light communications">Comunicazioni a luce visibile</li>
@@ -159,44 +165,52 @@
     <section id="pubblicazioni">
       <h2 data-en="Publications">Pubblicazioni</h2>
       <p data-en="Journal and conference papers from 2024 to 2026.">Articoli e contributi a conferenze dal 2024 al 2026.</p>
-      <ul class="papers">
-        <li>
-          <p class="paper-title" lang="en"><a href="https://doi.org/10.1109/TMC.2025.3640388">RIS Partitioning-Aided Multi-User Communications in Asymmetric RF/VLC Indoor Systems</a></p>
-          <p class="meta">C. Leoni, A. M. Vegni · IEEE Transactions on Mobile Computing · 2026</p>
-        </li>
-        <li>
-          <p class="paper-title" lang="en"><a href="https://doi.org/10.1109/TCOMM.2025.3624160">Time Switching-Variable Mode Splitting Protocol for STAR-RIS-Aided SWIPT in NOMA Networks</a></p>
-          <p class="meta">Y. Ata, C. Leoni, A. M. Vegni · IEEE Transactions on Communications · 2026</p>
-        </li>
-        <li>
-          <p class="paper-title" lang="en"><a href="https://doi.org/10.1109/MIOT.2026.3666765">Evaluating High-Impact Scenarios for IRS in Blockage-Affected IoT-VLC Systems</a></p>
-          <p class="meta">M. B. Rahaim, C. Leoni, S. Govindasamy, A. M. Vegni · IEEE Internet of Things Magazine · 2026</p>
-        </li>
-        <li>
-          <p class="paper-title" lang="en">A Handover Management Approach through Fluid Antenna Systems</p>
-          <p class="meta">Y. Ata, C. Leoni, A. M. Vegni · IEEE MASS · 2026</p>
-        </li>
-        <li>
-          <p class="paper-title" lang="en"><a href="https://doi.org/10.1109/CSNDSP68462.2026.11654377">A Cascade ISAC Framework for RIS-Assisted Asymmetric RF/VLC Systems</a></p>
-          <p class="meta">C. Leoni, V. K. Papanikolaou, A. M. Vegni, R. Schober · CSNDSP · 2026</p>
-        </li>
-        <li>
-          <p class="paper-title" lang="en"><a href="https://doi.org/10.1109/GLOBECOM59602.2025.11432468">A Novel Protocol for STAR-RIS-Assisted SWIPT Systems with Hybrid Elements</a></p>
-          <p class="meta">C. Leoni, Y. Ata, A. M. Vegni · IEEE GLOBECOM · 2025</p>
-        </li>
-        <li>
-          <p class="paper-title" lang="en"><a href="https://doi.org/10.1109/WCNC61545.2025.10978738">Impact of Control-Plane Uplink in Asymmetric RF/RIS-Aided VLC Network System</a></p>
-          <p class="meta">C. Leoni, A. M. Vegni · IEEE WCNC · 2025</p>
-        </li>
-        <li>
-          <p class="paper-title" lang="en"><a href="https://doi.org/10.1109/MCOM.001.2300249">A Reputation-Based Trustworthiness Concept for Wireless Networking in Vehicular Social Networks</a></p>
-          <p class="meta">A. M. Vegni, C. Leoni, V. Loscrì, A. Benslimane · IEEE Communications Magazine · 2024</p>
-        </li>
-        <li>
-          <p class="paper-title" lang="en"><a href="https://doi.org/10.23919/IFIPNetworking62109.2024.10619062">Reputation-Based Trustworthiness Degree in Interference-Variable Vehicular Networks</a></p>
-          <p class="meta">C. Leoni, A. M. Vegni, V. Loscrì, A. Benslimane · IFIP Networking · 2024</p>
-        </li>
-      </ul>
+      <div class="publication-group">
+        <h3 data-en="Articles">Articoli</h3>
+        <ul class="papers">
+          <li>
+            <p class="paper-title" lang="en"><a href="https://doi.org/10.1109/TMC.2025.3640388">RIS Partitioning-Aided Multi-User Communications in Asymmetric RF/VLC Indoor Systems</a></p>
+            <p class="meta">C. Leoni, A. M. Vegni · IEEE Transactions on Mobile Computing · 2026</p>
+          </li>
+          <li>
+            <p class="paper-title" lang="en"><a href="https://doi.org/10.1109/TCOMM.2025.3624160">Time Switching-Variable Mode Splitting Protocol for STAR-RIS-Aided SWIPT in NOMA Networks</a></p>
+            <p class="meta">Y. Ata, C. Leoni, A. M. Vegni · IEEE Transactions on Communications · 2026</p>
+          </li>
+          <li>
+            <p class="paper-title" lang="en"><a href="https://doi.org/10.1109/MIOT.2026.3666765">Evaluating High-Impact Scenarios for IRS in Blockage-Affected IoT-VLC Systems</a></p>
+            <p class="meta">M. B. Rahaim, C. Leoni, S. Govindasamy, A. M. Vegni · IEEE Internet of Things Magazine · 2026</p>
+          </li>
+          <li>
+            <p class="paper-title" lang="en"><a href="https://doi.org/10.1109/MCOM.001.2300249">A Reputation-Based Trustworthiness Concept for Wireless Networking in Vehicular Social Networks</a></p>
+            <p class="meta">A. M. Vegni, C. Leoni, V. Loscrì, A. Benslimane · IEEE Communications Magazine · 2024</p>
+          </li>
+        </ul>
+      </div>
+      <div class="publication-group">
+        <h3 data-en="Conference papers">Conferenze</h3>
+        <ul class="papers">
+          <li>
+            <p class="paper-title" lang="en">A Handover Management Approach through Fluid Antenna Systems</p>
+            <p class="meta" data-en="Y. Ata, C. Leoni, A. M. Vegni · IEEE MASS · 2026 · The Hong Kong Polytechnic University, Hong Kong, China">Y. Ata, C. Leoni, A. M. Vegni · IEEE MASS · 2026 · The Hong Kong Polytechnic University, Hong Kong, Cina</p>
+          </li>
+          <li>
+            <p class="paper-title" lang="en"><a href="https://doi.org/10.1109/CSNDSP68462.2026.11654377">A Cascade ISAC Framework for RIS-Assisted Asymmetric RF/VLC Systems</a></p>
+            <p class="meta" data-en="C. Leoni, V. K. Papanikolaou, A. M. Vegni, R. Schober · CSNDSP · 2026 · Edinburgh, United Kingdom">C. Leoni, V. K. Papanikolaou, A. M. Vegni, R. Schober · CSNDSP · 2026 · Edimburgo, Regno Unito</p>
+          </li>
+          <li>
+            <p class="paper-title" lang="en"><a href="https://doi.org/10.1109/GLOBECOM59602.2025.11432468">A Novel Protocol for STAR-RIS-Assisted SWIPT Systems with Hybrid Elements</a></p>
+            <p class="meta" data-en="C. Leoni, Y. Ata, A. M. Vegni · IEEE GLOBECOM · 2025 · Taipei, Taiwan">C. Leoni, Y. Ata, A. M. Vegni · IEEE GLOBECOM · 2025 · Taipei, Taiwan</p>
+          </li>
+          <li>
+            <p class="paper-title" lang="en"><a href="https://doi.org/10.1109/WCNC61545.2025.10978738">Impact of Control-Plane Uplink in Asymmetric RF/RIS-Aided VLC Network System</a></p>
+            <p class="meta" data-en="C. Leoni, A. M. Vegni · IEEE WCNC · 2025 · MiCo Milano Congressi, Milan, Italy">C. Leoni, A. M. Vegni · IEEE WCNC · 2025 · MiCo Milano Congressi, Milano, Italia</p>
+          </li>
+          <li>
+            <p class="paper-title" lang="en"><a href="https://doi.org/10.23919/IFIPNetworking62109.2024.10619062">Reputation-Based Trustworthiness Degree in Interference-Variable Vehicular Networks</a></p>
+            <p class="meta" data-en="C. Leoni, A. M. Vegni, V. Loscrì, A. Benslimane · IFIP Networking · 2024 · Thessaloniki, Greece">C. Leoni, A. M. Vegni, V. Loscrì, A. Benslimane · IFIP Networking · 2024 · Salonicco, Grecia</p>
+          </li>
+        </ul>
+      </div>
       <p><a href="https://scholar.google.com/citations?user=uhHrR7kAAAAJ&amp;hl=en" data-en="Google Scholar profile">Profilo Google Scholar</a></p>
     </section>
     <section class="split" id="formazione">
